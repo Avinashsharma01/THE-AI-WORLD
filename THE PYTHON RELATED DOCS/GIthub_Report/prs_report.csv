@@ -1,0 +1,73 @@
+Contributor,PR Title,PR Created,PR Merged
+Avinashsharma01,.gitignore file added,2025-07-19T16:53:25Z,Not merged
+Avinashsharma01,.gitignore file added,2025-07-19T17:45:41Z,2025-07-20T09:03:29Z
+Avinashsharma01,testing,2025-07-21T09:12:53Z,2025-07-21T09:13:14Z
+Avinashsharma01,Feature/login system avinash,2025-07-21T10:22:46Z,2025-07-21T10:23:34Z
+Avinashsharma01,Class Recordings part completed,2025-07-22T09:22:32Z,2025-07-22T09:31:18Z
+Avinashsharma01,Update TEAM_DEVELOPMENT_GUIDE.md,2025-07-30T18:54:17Z,2025-07-30T18:54:35Z
+sumit2221-div,"Add Batch, Course, and Fee models with schemas for the application",2025-07-20T15:08:19Z,2025-07-21T01:54:16Z
+sumit2221-div,"Implement batch and fee controllers, and add notice schema with admin…",2025-07-21T13:57:18Z,2025-07-21T15:54:04Z
+sumit2221-div,"Implement batch and fee management features with CRUD operations, val…",2025-07-22T06:33:13Z,2025-07-22T09:13:32Z
+sumit2221-div,"feat: add student dashboard controller to fetch student details, clas…",2025-07-23T09:24:26Z,2025-07-23T09:29:20Z
+sumit2221-div,fix some errors in admin controller and modilfy student and teacher c…,2025-07-26T10:23:22Z,2025-08-01T05:53:08Z
+sumit2221-div,Feature/admin dashboard sumit,2025-08-01T08:42:42Z,2025-08-01T09:33:52Z
+sumit2221-div,added all file,2025-08-02T06:18:23Z,2025-08-04T05:24:01Z
+sumit2221-div,added teacher management and course management,2025-08-05T06:46:33Z,2025-08-05T11:29:07Z
+sumit2221-div,intgrated all api by my end teacher management batch management and c…,2025-08-07T06:00:54Z,2025-08-07T13:51:11Z
+sumit2221-div,implemented add student to batch function,2025-08-09T14:30:21Z,2025-08-09T14:34:46Z
+sumit2221-div,fixed batch from,2025-08-10T16:22:13Z,2025-08-10T16:46:19Z
+sumit2221-div,updated batch form,2025-08-11T06:40:07Z,2025-08-11T07:02:04Z
+sumit2221-div,fixed some error of admin side and student side,2025-08-12T07:21:14Z,2025-08-12T09:54:44Z
+sumit2221-div,fixed slide bar,2025-08-13T04:56:40Z,Not merged
+sumit2221-div,Feature/admin dashboard sumit,2025-08-13T06:02:41Z,2025-08-13T06:13:42Z
+sumit2221-div,Feature/admin dashboard sumit,2025-08-13T06:22:39Z,2025-08-13T06:24:40Z
+sumit2221-div,Feature/admin dashboard sumit,2025-08-13T12:11:15Z,2025-08-13T16:22:42Z
+sumit2221-div,fully implemented user support,2025-08-14T06:57:08Z,2025-08-14T10:18:55Z
+princedesai012,Added material controller and updated model/Material,2025-07-21T12:57:03Z,2025-07-21T15:51:58Z
+princedesai012,Feature/resource sharing prince,2025-07-22T12:14:53Z,2025-07-22T15:18:30Z
+princedesai012,Update Material and tested all the api endpoints,2025-07-27T07:47:06Z,2025-07-29T05:44:36Z
+princedesai012,Feature/resource sharing prince,2025-07-31T16:21:16Z,2025-08-01T05:49:29Z
+princedesai012,update material,2025-08-08T14:52:08Z,2025-08-09T17:19:08Z
+princedesai012,update admin dashboard routes,2025-08-10T12:33:14Z,2025-08-10T16:54:39Z
+princedesai012,fetch Material Problem solve in Admin,2025-08-13T15:53:51Z,2025-08-13T18:31:21Z
+Sachinprajapa,Added dummy data and  RecordingCard UI layout,2025-07-21T13:40:34Z,Not merged
+Sachinprajapa,Feature/last3 days class recordings section sachin,2025-08-01T14:33:41Z,Not merged
+Sachinprajapa,Feature/last3 days class recordings section sachin,2025-08-04T11:03:20Z,Not merged
+gaurijakhmola,feat(student): Implement student profile management and upload functi…,2025-07-21T14:37:04Z,2025-07-21T15:56:50Z
+gaurijakhmola,Feature/student records gauri,2025-07-22T15:21:09Z,Not merged
+gaurijakhmola,Feature/student records gauri,2025-07-23T10:19:52Z,Not merged
+gaurijakhmola,Feature/student records gauri,2025-07-23T17:42:52Z,2025-07-24T05:00:51Z
+gaurijakhmola,Feature/student records gauri,2025-07-24T14:13:06Z,2025-07-24T15:18:33Z
+HoneyyNagpal,created files and added some code,2025-07-21T15:18:49Z,Not merged
+HoneyyNagpal,Add Fee Tracking JSX Components and Merge Main,2025-07-23T15:58:23Z,Not merged
+HoneyyNagpal,Feature/fee tracking honey,2025-07-25T14:13:50Z,2025-07-25T17:30:56Z
+HoneyyNagpal,Admin Fee Management ,2025-07-26T13:36:45Z,2025-07-29T05:44:57Z
+HoneyyNagpal,Created remaining files for fee management,2025-07-31T15:52:00Z,2025-08-01T05:51:46Z
+ishikaaa18, Teacher & Notice Module Implementation,2025-07-21T17:55:49Z,2025-07-22T04:48:02Z
+ishikaaa18,Feature/teacher dashboard ishika,2025-07-22T09:22:17Z,2025-07-22T09:34:25Z
+ishikaaa18,"Complete Teacher Module with Notices, Attendance, and Schedule APIs",2025-07-22T10:24:27Z,2025-07-22T10:26:37Z
+ishikaaa18,Enhance Teacher Dashboard with Engagement Stats for Materials & Recordings,2025-07-22T15:28:55Z,2025-07-23T02:43:02Z
+ishikaaa18,Implement Search by Title for Materials and Recordings,2025-07-23T07:30:31Z,2025-07-23T08:37:26Z
+ishikaaa18,Add Assigned Batches to Teacher Dashboard API,2025-07-23T10:21:04Z,2025-07-23T11:52:55Z
+ishikaaa18, Fix Material Upload Controller: Cloudinary Config + Streaming Upload,2025-07-23T15:45:31Z,2025-07-23T16:31:41Z
+ishikaaa18,This PR addresses issues related to student-batch assignment and their visibility in the teacher dashboard.,2025-07-25T11:29:40Z,Not merged
+ishikaaa18,Teacher Dashboard - Attendance Aggregation & Data Handling Improvements,2025-07-26T08:13:55Z,2025-07-27T05:06:01Z
+ishikaaa18,"Completed Home, Services, and About Pages",2025-07-29T16:01:43Z,Not merged
+ishikaaa18,"🚀 Pull Request: Completed Home, Services, and About Pages",2025-07-29T17:23:35Z,2025-07-29T18:13:22Z
+ishikaaa18,featured course updated to properly direct to service tab,2025-07-30T09:02:14Z,2025-07-30T09:12:30Z
+ishikaaa18,The dashboard aggregates all relevant information assigned to a teacher dashboard,2025-07-31T09:46:14Z,2025-07-31T13:27:35Z
+ishikaaa18," Full Teacher Dashboard with Profile Update, Batches, Students, Notices, and Schedule",2025-08-01T08:03:51Z,2025-08-01T09:34:56Z
+ishikaaa18,"This PR recovers my original Teacher Dashboard implementation (commit a2c0364), which included Profile Update, Batches, Students, Notices, and Schedule.  These changes were unintentionally overwritten when an outdated PR was merged. This restores all working components and ensures dashboard and login features function as intended.",2025-08-01T10:31:08Z,Not merged
+ishikaaa18,updated app.tsx and dashboard.tsx,2025-08-01T10:52:37Z,2025-08-01T10:58:19Z
+ishikaaa18,UI/UX Enhancements & Feature Integration Summary,2025-08-03T15:33:07Z,2025-08-04T05:12:32Z
+ishikaaa18,teacher dashboard working except the view and download of material part,2025-08-06T14:04:30Z,2025-08-07T09:17:41Z
+ishikaaa18,bloom scholar name changed to HighQ,2025-08-08T08:54:05Z,Not merged
+ishikaaa18,updated ui of super admin dashboard and bloomscholar name changed,2025-08-08T13:15:37Z,Not merged
+ishikaaa18,fixed dropdown issue,2025-08-10T08:41:05Z,2025-08-10T10:14:00Z
+ishikaaa18,"improved recording,attendance and assignment",2025-08-10T17:30:16Z,2025-08-10T17:45:06Z
+ishikaaa18,settings page changed to contact admin page and logo and favicon added,2025-08-11T17:58:00Z,2025-08-12T07:18:28Z
+ishikaaa18,fully functional assignment page,2025-08-12T07:30:24Z,2025-08-12T07:56:32Z
+ishikaaa18,updated admin dashboard,2025-08-12T16:52:00Z,2025-08-12T16:56:33Z
+ishikaaa18,fixed teacher dashboard issue and ui improved,2025-08-14T10:44:21Z,2025-08-14T12:21:35Z
+ishikaaa18,teacher dashboard ui updated,2025-08-14T13:08:06Z,Not merged
+ishikaaa18,teacher dashboard UI updated,2025-08-14T13:10:40Z,2025-08-14T14:14:15Z
