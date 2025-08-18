@@ -53,7 +53,7 @@
 
 
 
-# Iterating over strings:
+# # Iterating over strings:
 # name ="Avinash Sharma"
 # # for letter in name:
 # #     print(letter)
@@ -62,11 +62,11 @@
 # for index, letter in enumerate(name):
 #     print(f"Index: {index}, Letter: {letter}")
 #
+#
 
 
 
-
-# iterating over lists:
+# # iterating over lists:
 # colors = ["red", "green", "blue", "yellow"]
 #
 # # for color in colors:
@@ -74,15 +74,15 @@
 #
 # for index, color in enumerate(colors):
 #     print(f"Index: {index}, Color: {color}")
+#
 
 
-
-# while loop example:
-
-count = 0
-while count < 10:
-    if count % 2 == 0:
-        print(f"Count is: {count}")
-    count += 1
+# # while loop example:
+#
+# count = 0
+# while count < 10:
+#     if count % 2 == 0:
+#         print(f"Count is: {count}")
+#     count += 1
 
 

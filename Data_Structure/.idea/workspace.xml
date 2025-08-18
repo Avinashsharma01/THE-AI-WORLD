@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="16d9b106-a092-4357-ae42-3fae3e63ab94" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_04_Functions/practice.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_05_Data_Structures/practice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../NUMPY/numpy_masterclass.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../NUMPY/numpy_masterclass.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Pandas/pandas_masterclass.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../Pandas/pandas_masterclass.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/LEARNING_PROGRESS.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/LEARNING_PROGRESS.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_03_Control_Structures/Practice.py" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_03_Control_Structures/Practice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_04_Functions/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_04_Functions/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_05_Data_Structures/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_05_Data_Structures/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_09_Advanced_OOP/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_09_Advanced_OOP/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_10_Functional_Programming/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_10_Functional_Programming/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_11_Concurrency/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_11_Concurrency/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_12_Testing_Debugging/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_12_Testing_Debugging/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_13_Data_Science/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_13_Data_Science/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_14_Web_Development/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_14_Web_Development/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_15_APIs_Databases/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../THE PYTHON/Learning_material/Module_15_APIs_Databases/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../desktop.ini" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="31QUHMerIs2AhiDR92Fv5HbOMwP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "onboarding.tips.debug.path": "C:/Desktop/THE AI/Data_Structure/src/Main.java"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="16d9b106-a092-4357-ae42-3fae3e63ab94" name="Changes" comment="" />
+      <created>1755455703382</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755455703382</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

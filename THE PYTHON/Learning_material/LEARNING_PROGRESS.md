@@ -8,7 +8,7 @@ Track your progress through each module by checking off completed sections:
 
 -   [✅] **Module 1**: Python Basics & Environment Setup
 -   [✅] **Module 2**: Variables, Data Types & Operators
--   [] **Module 3**: Control Structures (Conditionals & Loops)
+-   [✅] **Module 3**: Control Structures (Conditionals & Loops)
 -   [] **Module 4**: Functions & Scope
 
 ### Phase 2: Intermediate (Modules 5-8) 🚀 CORE SKILLS
@@ -78,8 +78,9 @@ Track your progress through each module by checking off completed sections:
 -   Build production applications
 -   Work with databases and APIs
 -   Lead development projects
--   Mentor other developers
 
+[//]: # (-   Mentor other developers)
+[//]: # ()
 **Time Investment:** 20-24 weeks (1-2 hours daily)
 
 ## 📅 Suggested Learning Schedule
